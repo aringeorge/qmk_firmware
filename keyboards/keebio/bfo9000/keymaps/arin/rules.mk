@@ -1,3 +1,4 @@
 OLED_ENABLE = yes
 LTO_ENABLE = yes
 CONSOLE_ENABLE = yes
+NKRO_ENABLE = yes

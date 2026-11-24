@@ -4,6 +4,8 @@
 #define I2C1_SDA_PIN            14
 #define I2C1_SCL_PIN            15
 
+#define NKRO_DEFAULT_ON true
+
 #define OLED_DISPLAY_128X128
 #define SPLIT_LAYER_STATE_ENABLE
 #define SPLIT_LED_STATE_ENABLE
